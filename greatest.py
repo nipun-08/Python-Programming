@@ -1,0 +1,5 @@
+a=int(input("First" ))
+b=int(input("Second"))
+c=int(input("Third"))
+d=(a if a>c else c) if a>b else (b if(b>c) else c)
+print(d)
